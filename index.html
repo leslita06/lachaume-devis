@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lachaume · Devis événements et réceptions</title>
+<meta name="description" content="Composez le devis floral de votre mariage, de votre réception ou de votre événement d'entreprise avec la Maison Lachaume, maître fleuriste depuis 1845.">
+<link rel="icon" href="img/lachaume_logo_noir.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header class="top">
+  <a href="https://maisonlachaume.com" class="logo"><img src="img/lachaume_logo.svg" alt="Lachaume, maître fleuriste depuis 1845, Paris"></a>
+  <nav>
+    <div class="theme" role="group" aria-label="Version">
+      <button type="button" data-theme="sobre" class="on">Sobre</button><button type="button" data-theme="couleur">Couleur</button>
+    </div>
+    <a href="tel:+33142605974" class="tel">+33 (0)1 42 60 59 74</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-txt">
+    <p class="kicker">Mariages · Réceptions · Événements d'entreprise</p>
+    <h1>Vos événements,<br>signés Lachaume</h1>
+    <p class="lead">Composez votre décor floral en quelques minutes et recevez un devis détaillé, hors taxes et toutes taxes comprises, prêt à partager.</p>
+    <ul class="chiffres">
+      <li><strong>1845</strong><span>maître fleuriste à Paris</span></li>
+      <li><strong>Le blé</strong><span>signature de la maison</span></li>
+      <li><strong>J+1</strong><span>Paris, Neuilly, Boulogne</span></li>
+    </ul>
+    <a href="#composer" class="btn">Composer mon devis</a>
+  </div>
+  <figure class="hero-img"><img src="img/table-blanc-or.jpg" alt="Table de fête dressée en blanc et or, gerbes de blé Lachaume"></figure>
+</section>
+
+<main id="composer" class="config">
+  <div class="steps">
+    <section class="step-box">
+      <h2><span>1</span>Votre événement</h2>
+      <div id="types" class="choices"></div>
+    </section>
+
+    <section class="step-box">
+      <h2><span>2</span>Date et invités</h2>
+      <div class="fields">
+        <label>Date de l'événement<input type="date" id="date"></label>
+        <label>Nombre d'invités<input type="number" id="invites" min="1" max="2000" inputmode="numeric"></label>
+        <label>Invités par table<input type="number" id="partable" min="1" max="30" inputmode="numeric"></label>
+      </div>
+      <p class="note"><strong id="tables"></strong> · <span id="datenote"></span></p>
+    </section>
+
+    <section class="step-box">
+      <h2><span>3</span>Niveau de gamme</h2>
+      <div id="gammes" class="choices"></div>
+    </section>
+
+    <section class="step-box">
+      <h2><span>4</span>Vos pièces</h2>
+      <p class="note">Les quantités se calculent selon l'événement ; ajustez-les librement.</p>
+      <div id="pieces" class="pieces"></div>
+    </section>
+  </div>
+
+  <aside class="summary">
+    <div class="sum-card">
+      <p class="kicker">Votre devis</p>
+      <p id="s-meta" class="meta"></p>
+      <dl>
+        <div><dt>Total HT</dt><dd id="s-ht"></dd></div>
+        <div><dt>TVA 20 %</dt><dd id="s-tva"></dd></div>
+        <div class="ttc"><dt>Total TTC</dt><dd id="s-ttc"></dd></div>
+      </dl>
+      <p id="s-pp" class="pp"></p>
+      <button type="button" id="dl" class="btn full">Télécharger le devis (PDF)</button>
+      <button type="button" id="rdv" class="btn ghost full">Échanger avec l'atelier</button>
+      <button type="button" id="voir" class="lien">Voir l'aperçu du devis</button>
+      <p class="mini">Prix établis à partir des prix publics de la boutique en ligne ; « H » signale une hypothèse de chiffrage. TVA à confirmer.</p>
+    </div>
+  </aside>
+</main>
+
+<section id="apercu" class="apercu">
+  <h2 class="titre-sec">Aperçu du devis</h2>
+  <div class="paper-wrap"><article id="devis" class="paper"></article></div>
+</section>
+
+<section class="sources">
+  <h2 class="titre-sec">Comment ce devis est calculé</h2>
+  <div class="src-grid">
+    <div><h3>Prix de la boutique</h3><p>Chaque pièce part d'une création vendue sur maisonlachaume.com (prix publics TTC relevés le 30/12/2026), ramenée hors taxes. La gamme reprend les tailles de la boutique : Essentiel = Taille I, Signature = Taille II, Prestige = Taille III.</p></div>
+    <div><h3>Hypothèses signalées</h3><p>Trois lignes n'ont pas d'équivalent en boutique et sont chiffrées sur hypothèse : arche de cérémonie (blé doré à 1 € l'épi, d'après le Blé Doré 450 épis à 450 €), boutonnières, forfait de livraison et d'installation. Une table compte 10 invités par défaut.</p></div>
+    <div><h3>TVA, à vérifier</h3><p>20 % appliqués aux compositions et aux prestations. Les fleurs coupées vendues sans transformation relèvent du taux réduit de 10 % (BOFiP, BOI-TVA-LIQ-30-10-35). La répartition exacte se confirme avec le cabinet comptable de la maison.</p></div>
+  </div>
+</section>
+
+<footer class="pied">
+  <img src="img/lachaume_logo_blanc.png" alt="Lachaume">
+  <p>103 rue du Faubourg Saint-Honoré, 75008 Paris<br>Lundi 9 h-18 h · mardi au vendredi 8 h 30-19 h (mercredi 9 h) · samedi 8 h 30-17 h</p>
+  <p><a href="mailto:contact@lachaume.com">contact@lachaume.com</a> · <a href="tel:+33142605974">+33 (0)1 42 60 59 74</a></p>
+</footer>
+
+<div class="mbar">
+  <div><span>Total TTC</span><strong id="m-ttc"></strong></div>
+  <button type="button" id="m-dl" class="btn">Devis PDF</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/html2pdf.js@0.10.1/dist/html2pdf.bundle.min.js" defer></script>
+<script src="app.js?v=2" defer></script>
+</body>
+</html>
